@@ -4,6 +4,7 @@ Need for a one file db to easily integrate with build process
 
 * OrientDB: http://orientdb.com/docs/2.0/orientdb.wiki/Paginated-Local-Storage.html
 * MapDB: https://github.com/jankotek/mapdb/
+* ChronicleMap: https://github.com/OpenHFT/Chronicle-Map
 * Firebase: http://www.firebirdsql.org/en/documentation/
 * Sqlite: https://www.sqlite.org/
 
