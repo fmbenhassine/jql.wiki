@@ -1,0 +1,15 @@
+* [[Home]] 
+
+* [[Getting Started|getting-started]]
+
+* Documentation
+
+  * [[How to index a code base?|index-code]]
+  * [[How to query code with SQL?|query-code]]
+  * [[Database schema|database-schema]]
+
+* Get involved
+
+  * [[Technical design|technical-design]]
+  * [[Roadmap|roadmap]]
+  * [[Credits|credits]]
