@@ -1,3 +1,5 @@
+# References
+
 * [Programming Language Evolution via Source Code Query Languages](http://urma.com/pdf/plateau.pdf): _Raoul-Gabriel_ Urma
 (Computer Laboratory, University of Cambridge) And _Alan Mycroft_ (Computer Laboratory, University of Cambridge)
 
@@ -6,3 +8,9 @@
 * [.QL](https://en.wikipedia.org/wiki/.QL)
 
 * [Sample query in .QL](https://en.wikipedia.org/wiki/Semmle#Sample_query_in_QL)
+
+# Similar tools
+
+* [jQAssistant](https://jqassistant.org/get-started/): the same concept as JQL but with a graph database instead of a relational database
+
+* [jArchitect.com](http://jarchitect.com/cqlinq): A complete and more comprehensive product with a SQL-like code query language
