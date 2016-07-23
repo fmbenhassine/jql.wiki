@@ -12,4 +12,5 @@
 
   * [[Technical design|technical-design]]
   * [[Roadmap|roadmap]]
+  * [[References & Similar tools|references-and-similar-tools]]
   * [[Credits|credits]]
