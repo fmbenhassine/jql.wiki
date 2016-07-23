@@ -7,11 +7,13 @@
 
 ### About the relational model
 
-1. Should full qualified package name be added in type?
-This will avoid a join with Compilation_Unit when aggregating on package (the average number of classes by package for instance). After all, this is a [reporting database](http://martinfowler.com/bliki/ReportingDatabase.html), no problem if it's not in 3rd normal form :smile: 
-2. Does a "PACKAGE" table makes sense?
-3. What about method return types and thrown exceptions?
-4. How to design other relations? Think of:
+Note: The generated database is after all a [reporting database](http://martinfowler.com/bliki/ReportingDatabase.html), so no problem if it's not in 3rd normal form :smile:
+ 
+1. Should fully qualified package name be added in table `TYPE`? This will avoid a join with Compilation_Unit when aggregating on package (the average number of classes by package for instance).
+2. What about adding a column NB_METHODS in TYPE, NB_FIELDS in CLASS and NB_PARAMETERS in METHOD ? This will avoid joins to calculate them (and the information is available at indexing time). After all, it is a reporting database, so no problem if it contains [computed columns](http://stackoverflow.com/a/4708560)
+3. Does a "PACKAGE" table makes sense? Would this be redundant with COMPILATION_UNIT.PACKAGE_NAME ?
+4. What about method return types and thrown exceptions?
+5. How to design other relations? Think of:
  * "OVERRIDES": allows to determine if a method is overridden in a subtype
  * "OVERLOADS": allows to determine if a method is overloaded
  * "ANNOTATED_WITH": allows queries like "how many classes are annotated with more than 10 annotations?" This is for http://annotatiomania.com/ :wink: 
