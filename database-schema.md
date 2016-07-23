@@ -160,4 +160,4 @@ This is a relation between an element and the annotation declared on that elemen
 | TYPE_ID      	 | INT     	| The type id 	|
 | ANNOTATION_ID  | INT     	| The annotation id 	|
 
-Note: As of version 0.1, only annotation on classes/interfaces are indexed. Annotations on fields, methods and parameters will be added in future versions.
+Note: As of version 0.1, only annotations on classes/interfaces are indexed. Annotations on fields, methods and parameters will be added in future versions.
