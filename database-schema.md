@@ -93,10 +93,10 @@ This table represents a Java interface:
 
 | column  	 | type    	| description             	|
 |---------	 |---------	|-------------------------	|
-| ID      	 | INT     	| The class id 	|
-| NAME    	 | VARCHAR 	| The class name           	|
-| IS_PUBLIC 	 | INT 	        | 1 if the class is public, 0 otherwise |
-| CU_ID 	 | INT 	        | The id of the compilation unit in which this class is defined	|
+| ID      	 | INT     	| The interface id 	|
+| NAME    	 | VARCHAR 	| The interface name           	|
+| IS_PUBLIC 	 | INT 	        | 1 if the interface is public, 0 otherwise |
+| CU_ID 	 | INT 	        | The id of the compilation unit in which this interface is defined	|
 
 ### ENUMERATION
 
