@@ -8,6 +8,8 @@
   * [[How to query code with SQL?|query-code]]
   * [[Database schema|database-schema]]
 
+* [[Samples]]
+
 * Get involved
 
   * [[Technical design|technical-design]]
