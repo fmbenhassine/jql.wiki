@@ -42,7 +42,7 @@ This table represents a Java field:
 | IS_PUBLIC 	 | INT 	        | 1 if the field is public, 0 otherwise |
 | IS_STATIC 	 | INT 	        | 1 if the field is static, 0 otherwise 	|
 | IS_FINAL 	 | INT 	        | 1 if the field is final, 0 otherwise 	|
-| IS_TRANSIENT 	 | INT 	        | 1 if the field is abstract, 0 otherwise 	|
+| IS_TRANSIENT 	 | INT 	        | 1 if the field is transient, 0 otherwise 	|
 | TYPE_ID 	 | INT 	        | The id of the type in which this field is declared	|
 
 ### METHOD
