@@ -139,8 +139,8 @@ This is a relation between a type and it's base type. It is calculated from the 
 
 | column  	 | type    	| description             	|
 |---------	 |---------	|-------------------------	|
-| TYPE_ID      	 | INT     	| The annotation id 	|
-| EXTENDED_TYPE_ID      	 | INT     	| The annotation id 	|
+| TYPE_ID      	 | INT     	| The type id 	|
+| EXTENDED_TYPE_ID      	 | INT     	| The extended type id 	|
 
 ### IMPLEMENTS
 
