@@ -9,7 +9,7 @@ mvn io.github.benas:jql-maven-plugin:index
 ```
 
 This will create a file named `jql.db` in the `target` directory that you can
-query with your favorite SQL client or the provided [JQL shell](https://github.com/benas/jql#using-jql-shell).
+query with your favorite SQL client or the provided [JQL shell](https://github.com/benas/jql/wiki/query-code#using-jql-shell).
 
 #### Using java
 
