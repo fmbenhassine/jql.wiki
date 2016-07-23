@@ -1,4 +1,11 @@
-# TODOs and Open questions
+# Open questions
+
+### In general 
+
+1. What about the ability to query the database with JPQL? Just create a JPA model and it's done 😉 
+2. Incremental indexing: what about a VCS commit hook that reindexes only the changes to the database (and not the entire code base)
+
+### About the relational model
 
 1. Should full qualified package name be added in type?
 This will avoid a join with Compilation_Unit when aggregating on package (the average number of classes by package for instance). After all, this is a [reporting database](http://martinfowler.com/bliki/ReportingDatabase.html), no problem if it's not in 3rd normal form :smile: 
