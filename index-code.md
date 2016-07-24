@@ -22,7 +22,7 @@ This will create a file named `jql.db` in the `target` directory.
 
 #### Using your IDE
 
-All Java IDEs provide a way to add an external tool. The following is an example of how to do it with IntelliJ Idea. Eclipse and Netbeans provides similar wizards.
+All Java IDEs provide a way to add an external tool. The following is an example of how to do it with IntelliJ Idea. Eclipse and Netbeans provide similar wizards.
 
 ###### 1. Add the JQL engine as external tool
 
