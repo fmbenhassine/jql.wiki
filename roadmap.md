@@ -2,7 +2,7 @@
 
 ### In general 
 
-1. What about the ability to query the database with JPQL? Just create a JPA model and it's done 😉 
+1. What about the ability to query the database with JPQL? Just create a JPA model and it's done :smile:
 2. What about adding the ability to use a NoSQL model (Think of JSON documents, [document query language](https://docs.mongodb.com/manual/tutorial/query-documents/) and [aggregation pipeline](https://docs.mongodb.com/manual/core/aggregation-pipeline/))
 3. Incremental indexing: what about a VCS commit hook that reindexes only the changes to the database (and not the entire code base)
 
