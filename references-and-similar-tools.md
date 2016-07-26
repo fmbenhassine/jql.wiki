@@ -11,6 +11,6 @@
 
 # Similar tools
 
-* [jQAssistant](https://jqassistant.org/get-started/): the same concept as JQL but with a graph database instead of a relational database
+* [jQAssistant](https://jqassistant.org/get-started/): the same concept as JQL but with a graph database instead of a relational database. Really interesting! Kudos to the authors. A graph model is probably better than a relational model for some queries
 
 * [jArchitect.com](http://jarchitect.com/cqlinq): A complete and more comprehensive product with a SQL-like code query language
