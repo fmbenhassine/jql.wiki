@@ -7,15 +7,19 @@ You can find here pre-indexed JQL databases of some popular open source projects
 
 Examples:
 
-#### 1. The longest class name in Hibernate is `CascadeStyleLoadPlanBuildingAssociationVisitationStrategy`:
+#### 1. Find the longest class name in Hibernate:
 
 ![hibernate](https://cloud.githubusercontent.com/assets/1210553/17135858/282c723a-5332-11e6-9e9c-283c4496d2d2.png)
 
-#### 2. Spring has some interfaces with more than 30 methods:
+#### 2. Find methods with many parameters in Hibernate:
+
+![hibernate](https://cloud.githubusercontent.com/assets/1210553/17136622/c58defc8-5336-11e6-9556-72cc47e1038a.png)
+
+#### 3. Find interfaces with many methods in Spring:
 
 ![spring](https://cloud.githubusercontent.com/assets/1210553/17136159/097ba49e-5334-11e6-9f54-edd7ffe8abed.png)
 
-#### 3. Spring has 106 "simple" classes:
+#### 4. Spring has 106 "simple" classes:
 
 ```sql
 SELECT name FROM CLASS WHERE name LIKE 'Simple%' and name NOT LIKE '%Test%';
