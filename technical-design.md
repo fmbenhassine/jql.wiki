@@ -22,7 +22,7 @@ Essential component to integrate the tool in the build/reporting process. Usuall
 
 # Shell
 
-Depends on the model (SQL, NoSql), should provide an command line interface to query the database.
+Depends on the model (SQL, NoSql), should provide a command line interface to query the database.
 
 For sqlite3: 
  * Sqlite tools: https://www.sqlite.org/download.html
