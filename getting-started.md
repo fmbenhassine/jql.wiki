@@ -1,7 +1,4 @@
-JQL tools are distributed as executable jars:
-
-* jql-core: [download jar](https://oss.sonatype.org/content/groups/public/io/github/benas/jql-core/0.1/jql-core-0.1.jar)
-* jql-shell: [download jar](https://oss.sonatype.org/content/groups/public/io/github/benas/jql-shell/0.1/jql-shell-0.1.jar)
+JQL tools are distributed as executable jars. Download the latest distribution file `jql-dist-${version}.zip` from [here](https://github.com/benas/jql/releases) and unzip it. The `lib` directory contains `jql-core` and `jql-shell` jars.
 
 **Note: JQL tools require Java 1.8+**
 
