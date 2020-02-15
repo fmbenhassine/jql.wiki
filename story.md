@@ -1,4 +1,4 @@
-This section is about the idea behind [JQL](https://github.com/benas/jql) project. I was working on a legacy code base and stumbled upon this method:
+This section is about the idea behind the project. I was working on a legacy code base and stumbled upon this method:
 
 ![long-test-name](https://user-images.githubusercontent.com/1210553/74478165-16613700-4ead-11ea-93e2-be92daa6c2f3.png)
 
