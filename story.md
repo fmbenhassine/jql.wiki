@@ -31,10 +31,10 @@ So I decided to share my thougths with [Lukas Eder](https://twitter.com/lukasede
 
 Lukas posted two links on [reddit](https://redd.it/4tk7ai) and [hacker news](https://news.ycombinator.com/item?id=12120690) which got some attention by interested people. Some users pointed out that a graph model with [jqassistant](https://jqassistant.org/) would be more appropriate than a relational model. I do agree, that's a good point. But IMO it really depends on how you would like to model your code base and more importantly how you want to query it.
 
-Other folks have [tweeted](https://twitter.com/Hibernate/status/757887630939947008) [about it](https://twitter.com/overopshq/status/757790802936340480) which made me even more confident:
+Other folks have [tweeted](https://twitter.com/Hibernate/status/757887630939947008) [about it](https://twitter.com/overopshq/status/757790802936340480) which made me even more confident (I used to be `@Pragmatic_Coder` on twitter..):
 
 ![Screenshot 2020-02-13 at 22 31 28](https://user-images.githubusercontent.com/1210553/74480158-b4a2cc00-4eb0-11ea-84dc-c5d97e5cc3fe.png)
 
 ![Screenshot 2020-02-13 at 22 34 12](https://user-images.githubusercontent.com/1210553/74480324-00557580-4eb1-11ea-98f0-37b517fc1b32.png)
 
-At the time of writing this, JQL version is 0.1. It [works fine](https://github.com/benas/jql/wiki/Samples) but is still a PoC. I'm still evaluating if the relational model is a good fit to query code. If you are interested, you are welcome to give it a try and tell me what do you think. I would love to hear your thoughts!
+At the time of writing this, JQL version is at 0.1. It [works fine](https://github.com/benas/jql/wiki/Samples) but is still a PoC. I'm still evaluating if the relational model is a good fit to query code. If you are interested, you are welcome to give it a try and tell me what do you think. I would love to hear your thoughts!
