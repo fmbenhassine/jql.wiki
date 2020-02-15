@@ -1,6 +1,8 @@
-* [[Home]] 
+* Introduction 
 
-* [[Getting Started|getting-started]]
+  * [[Home]] 
+  * [[The story behind JQL|story]]
+  * [[Getting Started|getting-started]]
 
 * Documentation
 
