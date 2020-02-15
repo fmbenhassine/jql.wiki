@@ -2,7 +2,7 @@ This section is about the idea behind the project. I was working on a legacy cod
 
 ![long-test-name](https://user-images.githubusercontent.com/1210553/74478165-16613700-4ead-11ea-93e2-be92daa6c2f3.png)
 
-Fortunately, I had a 27' screen to see it entirely without scrolling right :smile: This is a test method, so probably it's fine, but I'm not sure.. Anyway, the first questions that came to my mind at that time were:
+Fortunately, I had a 27' screen to see it entirely without scrolling to the right :smile: This is a test method, so probably it's fine, but I'm not sure.. Anyway, the first questions that came to my mind at that time were:
 
 * Are all test method names are as long as that? 
 * What is the longest method name in this code base?
