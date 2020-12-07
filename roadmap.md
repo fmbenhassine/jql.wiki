@@ -17,5 +17,5 @@ Note: The generated database is after all a [reporting database](http://martinfo
 5. How to design other relations? Think of:
  * "OVERRIDES": allows to determine if a method is overridden in a subtype
  * "OVERLOADS": allows to determine if a method is overloaded
- * "ANNOTATED_WITH": allows queries like "how many classes are annotated with more than 10 annotations?" This is for http://annotatiomania.com/ :wink: 
+ * "ANNOTATED_WITH": allows queries like "how many classes are annotated with more than 10 annotations?" This is for [annotatiomania™](https://dzone.com/articles/annotatiomania™-or-why-did) :wink: 
  * Any other meaningful relations?
