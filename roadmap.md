@@ -19,3 +19,11 @@ Note: The generated database is after all a [reporting database](http://martinfo
  * "OVERLOADS": allows to determine if a method is overloaded
  * "ANNOTATED_WITH": allows queries like "how many classes are annotated with more than 10 annotations?" This is for [annotatiomania™](https://dzone.com/articles/annotatiomania™-or-why-did) :wink: 
  * Any other meaningful relations?
+
+# Open ideas
+
+JQL relies on an external library (JavaParser) to create the AST and transform it into a relational database. JQL could be implemented as an IDE plugin, in which case it could use the IDE capability to parse code and provide the AST. For IntelliJ IDEA, see the following resources:
+
+* https://intellij-support.jetbrains.com/hc/en-us/community/posts/206767425-How-to-get-an-Abstract-Syntax-Tree-from-IntelliJ-IDEA
+* http://www.jetbrains.org/intellij/sdk/docs/basics/psi_cookbook.html
+* http://www.jetbrains.org/intellij/sdk/docs/basics/architectural_overview.html (see PSI files)
